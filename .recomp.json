@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Slam 'n Jam '96 featuring Magic & Kareem",
+  "system": "PS1",
+  "type": "decomp",
+  "status": "in-progress",
+  "project": "slamjam96_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00022"
+  },
+  "notes": "Matching progress is 31.24% bytes · 717/1,187 functions as of December 3, 2026. Splat is the planned export layout."
+}
