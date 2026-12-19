@@ -10,7 +10,7 @@ Maintained by dcmpbass.
 
 ## Progress
 
-Matching progress is 31.24% bytes · 717/1,187 functions as of December 3, 2026. Splat is the planned export layout.
+Matching progress is 34.02% bytes · 742/1,187 functions as of December 19, 2026. Splat is the planned export layout.
 
 ## Contributing
 
